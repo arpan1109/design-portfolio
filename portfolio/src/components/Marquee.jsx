@@ -7,9 +7,11 @@ export default function Marquee() {
     "/images/cleo-abram.png",
     "/images/altman.png",
     "/images/gta-car.webp",
-    "/images/burger.webp",
+    "/images/ferncopy.webp",
     "/images/brain.webp",
+    "/images/aesthetic.png",
     "/images/trump-target.png",
+    "/images/hanta.webp",
   ];
   
   const row2 = [
@@ -21,17 +23,21 @@ export default function Marquee() {
     "/images/online-earning.png",
     "/images/elon-evolution.png",
     "/images/hiest-thumbnail.png",
+    "/images/me-thumbnail.jpg",
     "/images/gta-fails.webp",
-    "/images/golden-island.webp",
+
   ];
   
   const row3 = [
     "/images/golden-product.png",
     "/images/remake2.png",
     "/images/Hitler-downfall-thumbnail.png",
-    "/images/hotel-compare.webp",
-    "/images/paisa.webp",
+    "/images/camera.png",
+    // "/images/hotel-compare.webp",
+    "/images/secret-island.webp",
     "/images/gemini.webp",
+    "/images/paisa.webp",
+    "/images/market collapse.webp",
     "/images/thumb-importance.webp",
   ];
 

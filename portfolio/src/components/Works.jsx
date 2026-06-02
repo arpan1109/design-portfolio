@@ -1,33 +1,37 @@
 import React, { useEffect } from "react";
 import { Link } from "react-router-dom";
-import Footer from "../components/Footer"; // Double-check this path matches your folder layout
+import Footer from "../components/Footer"; 
 
 const allProjects = [
   { title: "Tech review", image: "/images/DRONE-review.png" },
-  { title: "I Investigated Island", image: "/images/golden-island.webp" },
+  { title: "I Investigated Island", image: "/images/market collapse.webp" },
   { title: "Explainer", image: "/images/altman.png" },
-  { title: "Self Growth", image: "/images/olag-remake.jpeg" },
   { title: "Editing", image: "/images/thumbnail editing.png" },
+  { title: "Self Growth", image: "/images/olag-remake.jpeg" },
   { title: "Unique Identity", image: "/images/millionare.webp" },
   { title: "Airbnb", image: "/images/remake.jpg" },
   { title: "Case Study", image: "/images/charles.jpg" },
   { title: "Space", image: "/images/black hole.png" },
+  { title: "Space", image: "/images/camera.png" },
   { title: "Doomsday Secret", image: "/images/doomsday.webp" },
   { title: "Personal Growth", image: "/images/golden-product.png" },
   { title: "Explainer", image: "/images/charles-2.png" },
+  { title: "Food Review", image: "/images/hanta.webp" },
   { title: "AI comparison", image: "/images/ai-compare.webp" },
+  { title: "GTA V", image: "/images/secret-island.webp" },
+  { title: "AI comparison", image: "/images/ferncopy.webp" },
   { title: "Historical", image: "/images/Hitler-downfall-thumbnail.png" },
+  { title: "Case Study", image: "/images/aesthetic.png" },
   { title: "Rewire Brain", image: "/images/brain.webp" },
   { title: "Technical Documentary", image: "/images/elon-evolution.png" },
   { title: "Lifestyle", image: "/images/Secret serum.png" },
-  { title: "Food Review", image: "/images/burger.webp" },
   { title: "GTA V", image: "/images/gta-fails.webp" },
   { title: "Comparison", image: "/images/remake2.png" },
   { title: "Case Study", image: "/images/cleo-abram.png" },
   { title: "Heist", image: "/images/hiest-thumbnail.png" },
   { title: "News", image: "/images/trump-target.png" },
-  { title: "Mystery", image: "/images/control.webp" },
   { title: "Hidden Feature", image: "/images/gemini.webp" },
+  { title: "Mystery", image: "/images/control.webp" },
   { title: "Space Thumbnail", image: "/images/saturn.webp" },
 ];
 
