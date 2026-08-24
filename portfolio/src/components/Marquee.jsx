@@ -21,7 +21,7 @@ export default function Marquee() {
     "/images/ai-compare.webp",
     "/images/millionare.webp",
     // "/images/gta-car.webp",
-    "/images/course-charleswebp",
+    "/images/course-charles.webp",
     "/images/online-earning.png",
     "/images/elon-evolution.png",
     "/images/hiest-thumbnail.png",
