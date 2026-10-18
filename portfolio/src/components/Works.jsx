@@ -5,10 +5,13 @@ import Footer from "../components/Footer";
 const allProjects = [
   { title: "Tech review", image: "/images/DRONE-review.png" },
   { title: "I Investigated Island", image: "/images/market collapse.webp" },
+  { title: "I Investigated Island", image: "/images/content guide thumbnail_.png" },
   { title: "Explainer", image: "/images/altman.png" },
+  { title: "News", image: "/images/trump-target.png" },
   { title: "Editing", image: "/images/thumbnail editing.png" },
   { title: "Editing", image: "/images/iman-documentry.png" },
   { title: "Self Growth", image: "/images/olag-remake.jpeg" },
+  { title: "Unique Identity", image: "/images/golden state killer.png" },
   { title: "Unique Identity", image: "/images/millionare.webp" },
   { title: "F1", image: "/images/f1-max.png" },
   { title: "Airbnb", image: "/images/remake.jpg" },
@@ -33,9 +36,8 @@ const allProjects = [
   { title: "Comparison", image: "/images/remake2.png" },
   { title: "Case Study", image: "/images/cleo-abram.png" },
   { title: "Heist", image: "/images/hiest-thumbnail.png" },
-  { title: "News", image: "/images/trump-target.png" },
   { title: "Hidden Feature", image: "/images/gemini.webp" },
-  { title: "Mystery", image: "/images/control.webp" },
+  // { title: "Mystery", image: "/images/control.webp" },
   { title: "Space Thumbnail", image: "/images/saturn.webp" },
 ];
 

@@ -5,6 +5,7 @@ export default function Marquee() {
     "/images/doomsday.webp",
     "/images/charles.jpg",
     "/images/cleo-abram.png",
+    "/images/content guide thumbnail_.png",
     "/images/altman.png",
     // "/images/gta-car.webp",
     "/images/f1-max.png",
@@ -18,6 +19,7 @@ export default function Marquee() {
   const row2 = [
     "/images/olag-remake.jpeg",
     "/images/remake.jpg",
+    "/images/golden state killer.png",
     "/images/ai-compare.webp",
     "/images/millionare.webp",
     // "/images/gta-car.webp",
@@ -40,7 +42,7 @@ export default function Marquee() {
     "/images/gemini.webp",
     "/images/paisa.webp",
     "/images/market collapse.webp",
-    "/images/thumb-importance.webp",
+    // "/images/thumb-importance.webp",
   ];
 
   return (
