@@ -3,16 +3,16 @@ import { Link } from "react-router-dom";
 import Footer from "../components/Footer"; 
 
 const allProjects = [
-  { title: "Gaming Thumnail", image: "/images/gta thumb-1.webp" },
+  { title: "Gaming Thumnail", image: "/images/gta thumb 1.webp" },
   { title: "Tech review", image: "/images/DRONE-review.png" },
-  { title: "I Investigated Island", image: "/images/tom vs tobbey2.webp" },
+  { title: "I Investigated Island", image: "/images/tom vs tobey2.webp },
   { title: "I Investigated Island", image: "/images/market collapse.webp" },
-  { title: "Explainer", image: "/images/pep guardiola cups.webp" },
+  { title: "Explainer", image: "/images/pep guadiola cups.webp" },
   { title: "Explainer", image: "/images/altman.png" },
   { title: "News", image: "/images/vison quest.webp" },
   { title: "News", image: "/images/trump-target.png" },
   { title: "Editing", image: "/images/final remake.webp" },
-  { title: "Editing", image: "/images/robot employee.png" },
+  { title: "Editing", image: "/images/robot employee.webp" },
   { title: "Editing", image: "/images/thumbnail editing.png" },
   { title: "Editing", image: "/images/iman-documentry.png" },
   { title: "Self Growth", image: "/images/olag-remake.jpeg" },
