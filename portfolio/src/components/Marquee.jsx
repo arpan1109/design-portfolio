@@ -2,7 +2,8 @@ import React from "react";
 
 export default function Marquee() {
   const row1 = [
-    "/images/doomsday.webp",
+    // "/images/doomsday.webp",
+    "/images/pep guardiola cups.webp",
     "/images/charles.jpg",
     "/images/cleo-abram.png",
     "/images/content guide thumbnail_.png",
@@ -11,7 +12,8 @@ export default function Marquee() {
     "/images/f1-max.png",
     "/images/ferncopy.webp",
     "/images/brain.webp",
-    "/images/aesthetic.png",
+    // "/images/aesthetic.png",
+    "/images/vison quest.webp",
     "/images/trump-target.png",
     "/images/hanta.webp",
   ];
@@ -19,9 +21,11 @@ export default function Marquee() {
   const row2 = [
     "/images/olag-remake.jpeg",
     "/images/remake.jpg",
+    "/images/final remake.webp",
     "/images/golden state killer.png",
     "/images/ai-compare.webp",
     "/images/millionare.webp",
+    "/images/tom vs tobby2.webp",
     // "/images/gta-car.webp",
     "/images/course-charles.png",
     "/images/online-earning.png",
@@ -39,8 +43,8 @@ export default function Marquee() {
     "/images/camera.png",
     // "/images/hotel-compare.webp",
     "/images/secret-island.webp",
-    "/images/gemini.webp",
-    "/images/paisa.webp",
+    // "/images/gemini.webp",
+    // "/images/paisa.webp",
     "/images/market collapse.webp",
     // "/images/thumb-importance.webp",
   ];
