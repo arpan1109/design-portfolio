@@ -3,7 +3,7 @@ import React from "react";
 export default function Marquee() {
   const row1 = [
     // "/images/doomsday.webp",
-    "/images/pep guardiola cups.webp",
+    "/images/pep guadiola cups.webp",
     "/images/charles.jpg",
     "/images/cleo-abram.png",
     "/images/content guide thumbnail_.png",
