@@ -3,13 +3,14 @@ import { Link } from "react-router-dom";
 import Footer from "../components/Footer"; 
 
 const allProjects = [
-  { title: "Gaming Thumnail", image: "/images/gta thumb 1.webp" },
+  { title: "Gaming Thumnail", image: "/images/thumb gta 2.webp" },
   { title: "Tech review", image: "/images/DRONE-review.png" },
-  { title: "I Investigated Island", image: "/images/tom vs tobey2.webp },
+  { title: "I Investigated Island", image: "/images/tom vs tobey2.webp "},
   { title: "I Investigated Island", image: "/images/market collapse.webp" },
   { title: "Explainer", image: "/images/pep guadiola cups.webp" },
   { title: "Explainer", image: "/images/altman.png" },
   { title: "News", image: "/images/vison quest.webp" },
+  { title: "F1", image: "/images/f1-max.png" },
   { title: "News", image: "/images/trump-target.png" },
   { title: "Editing", image: "/images/final remake.webp" },
   { title: "Editing", image: "/images/robot employee.webp" },
@@ -19,7 +20,6 @@ const allProjects = [
   { title: "Unique Identity", image: "/images/golden state killer.png" },
   { title: "Unique Identity", image: "/images/millionare.webp" },
   { title: "Unique Identity", image: "/images/sample revised.webp" },
-  { title: "F1", image: "/images/f1-max.png" },
   { title: "Airbnb", image: "/images/remake.jpg" },
   { title: "Case Study", image: "/images/charles.jpg" },
   { title: "FC26", image: "/images/thumb gta 2.webp" },
