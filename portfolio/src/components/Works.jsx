@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 import Footer from "../components/Footer"; 
 
 const allProjects = [
-  { title: "Gaming Thumnail", image: "/images/thumb gta 2.webp" },
+  { title: "Gaming Thumnail", image: "/images/gta thumb 1.webp" },
   { title: "Tech review", image: "/images/DRONE-review.png" },
   { title: "I Investigated Island", image: "/images/tom vs tobey2.webp "},
   { title: "I Investigated Island", image: "/images/market collapse.webp" },

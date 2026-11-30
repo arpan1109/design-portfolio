@@ -4,13 +4,13 @@ export default function Marquee() {
   const row1 = [
     // "/images/doomsday.webp",
     "/images/pep guadiola cups.webp",
-    "/images/charles.jpg",
     "/images/cleo-abram.png",
     "/images/content guide thumbnail_.png",
+    "/images/f1-max.png",
     "/images/altman.png",
     "/images/vison quest.webp",
     // "/images/gta-car.webp",
-    "/images/f1-max.png",
+    "/images/charles.jpg",
     "/images/ferncopy.webp",
     "/images/brain.webp",
     // "/images/aesthetic.png",
@@ -32,13 +32,15 @@ export default function Marquee() {
     "/images/elon-evolution.png",
     "/images/hiest-thumbnail.png",
     "/images/me-thumbnail.jpg",
-    "/images/gta-fails.webp",
-
+    
   ];
   
   const row3 = [
+    "/images/vison quest.webp",
     "/images/golden-product.png",
     "/images/remake2.png",
+    "/images/gta thumb 1.webp",
+    "/images/gta-fails.webp",
     "/images/Hitler-downfall-thumbnail.png",
     "/images/camera.png",
     // "/images/hotel-compare.webp",
